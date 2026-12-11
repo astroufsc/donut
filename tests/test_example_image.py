@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2015-present Tiago Ribeiro <tribeiro@ufs.br>
+# SPDX-License-Identifier: GPL-2.0-or-later
+
 """Fit Tokovinin's example image code/focus.fits with code/donut.par."""
 
 import json

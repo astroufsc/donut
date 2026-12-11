@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2015-present Tiago Ribeiro <tribeiro@ufs.br>
+# SPDX-License-Identifier: GPL-2.0-or-later
+
 """donut.fit_catalog, the in-process fit of a catalog."""
 
 import json

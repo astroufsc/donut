@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2015-present Tiago Ribeiro <tribeiro@ufs.br>
+# SPDX-License-Identifier: GPL-2.0-or-later
+
 """Shared parameters and synthetic images for the tests."""
 
 from pathlib import Path

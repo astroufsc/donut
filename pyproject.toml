@@ -2,6 +2,7 @@
 name = "donut"
 version = "0.1.0"
 description = "Measure low-order aberrations (Zernike terms) from defocused star images"
+license = "GPL-2.0-or-later"
 authors = [
     { name = "Tiago Ribeiro", email = "tribeiro@ufs.br" },
 ]
@@ -49,6 +50,9 @@ target-version = "py313"
 [tool.ruff.lint]
 # no N: the IDL routine and variable names (Rpix, Fact, getimage...) are kept
 select = ["E4", "E7", "E9", "F", "I", "UP", "B", "NPY"]
+
+[tool.ruff.lint.flake8-copyright]
+notice-rgx = "(?i)# SPDX-FileCopyrightText:\\s\\d{4}(-(\\d{4}|present))*"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

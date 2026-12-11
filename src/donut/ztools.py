@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2015-present Tiago Ribeiro <tribeiro@ufs.br>
+# SPDX-License-Identifier: GPL-2.0-or-later
+
 """Toolbox of Zernike polynomials.
 
 Translation to Python of A. Tokovinin's IDL donut code, ztools.pro -> ztools.py.

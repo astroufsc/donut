@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2015-present Tiago Ribeiro <tribeiro@ufs.br>
+# SPDX-License-Identifier: GPL-2.0-or-later
+
 """ZernMap on synthetic fields with known patterns."""
 
 import numpy as np

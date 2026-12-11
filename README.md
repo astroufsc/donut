@@ -96,3 +96,7 @@ uv run ruff check . && uv run ruff format --check .
 - `src/donut/zernmap.py`: `ZernMap`, field maps of the Zernike terms.
 - `src/donut/catalog.py`: `fit_catalog`; `src/donut/cli.py`: the `donut` command.
 - `src/donut/donut.json`: the parameters of `code/donut.par`, in JSON.
+
+## License
+
+GPL-2.0-or-later, as declared by the original `setup.py` ("GPL v2").

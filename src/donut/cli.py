@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2015-present Tiago Ribeiro <tribeiro@ufs.br>
+# SPDX-License-Identifier: GPL-2.0-or-later
+
 """The ``donut`` command: fit the donuts of a SExtractor catalog.
 
 With mpi4py and more than one MPI rank (``mpirun -np N donut ...``) the

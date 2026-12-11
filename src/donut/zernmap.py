@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2015-present Tiago Ribeiro <tribeiro@ufs.br>
+# SPDX-License-Identifier: GPL-2.0-or-later
+
 """Map Zernike terms over the field into hexapod corrections.
 
 Positions are in pixels; ``center`` is the optical axis on the detector and

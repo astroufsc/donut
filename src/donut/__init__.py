@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2015-present Tiago Ribeiro <tribeiro@ufs.br>
+# SPDX-License-Identifier: GPL-2.0-or-later
+
 """Measure low-order aberrations from defocused star images ("donuts").
 
 Python translation of A. Tokovinin's IDL donut code by Tiago Ribeiro.
