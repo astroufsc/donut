@@ -81,6 +81,14 @@ The `Donut` class keeps the routine names of the IDL code (`readpar`,
 `init`, `extract`, `fit`, `find`, `getimage`, ...). Set `EFOC` to +1 for
 intra-focal images and -1 for extra-focal ones.
 
+## Development
+
+```sh
+uv sync
+uv run pytest
+uv run ruff check . && uv run ruff format --check .
+```
+
 ## Layout
 
 - `src/donut/don11.py`: the `Donut` class (translation of `code/don11.pro`).
