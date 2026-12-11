@@ -17,6 +17,12 @@ dependencies = [
 mpi = [
     "mpi4py>=4.0",
 ]
+plot = [
+    "matplotlib>=3.9",
+]
+
+[project.scripts]
+donut = "donut.cli:main"
 
 [project.urls]
 Homepage = "https://github.com/astroufsc/donut"
